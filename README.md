@@ -89,7 +89,6 @@ float calcularLGR(float e) {
 
 Diseñado mediante respuesta en frecuencia.
 
-**Margen de fase obtenido: 59.95°**
 
 ### Función de transferencia discreta
 
