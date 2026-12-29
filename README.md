@@ -1,5 +1,3 @@
-# RWIP-Control-LGR-Bode
-Diseño e implementación de un péndulo invertido con rueda de reacción (RWIP), modelado mediante las leyes de Newton. Incluye controladores digitales LGR y PI con adelanto, simulaciones en MATLAB/Simulink y validación experimental con Arduino UNO, sensor AS5600 y puente H BTS7960.
 
 # Péndulo invertido con rueda de reacción (RWIP)
 
@@ -26,11 +24,11 @@ mediante dos controladores digitales:
 El sistema utiliza Arduino UNO, un sensor AS5600 y un
 motor DC 775 controlado mediante el puente H BTS7960.
 
-![Prototipo RWIP](figuras/prototipo.jpg)
+![Prototipo RWIP](Prototipo.jpg)
 
 ## Informe técnico
 
-**[Leer informe completo en PDF](Informe_Final_RWIP.pdf)**
+**[Leer informe completo en PDF](Informe_RWIP.pdf)**
 
 ---
 
